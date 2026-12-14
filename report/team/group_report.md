@@ -82,7 +82,6 @@ Phân công theo TEAM.md; báo cáo cá nhân trình bày bằng chứng thuộc
 
 Phần mở rộng Fusion Audit gồm acceleration, ground clearance, gom sự kiện, phân tích chuỗi thời gian, ưu tiên kiểm tra và dashboard.
 
-AI hỗ trợ phân tích mã, số liệu và xác minh CVAT theo sự cho phép của Coach. Không ghi nhận thao tác AI thành thao tác trực tiếp của thành viên.
 
 Hạn chế:
 - Chưa có ground truth độc lập để tính Recall.

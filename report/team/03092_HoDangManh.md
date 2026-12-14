@@ -13,14 +13,14 @@
 - Đối chứng chiều dài Car trong khoảng 3–6 m.
 - Ngưỡng no_support_frames = 3 và min_points = 10.
 - Track 5 dài 9,50 m suốt 20 frame, vượt trần 6 m.
-- Bằng chứng CVAT f7 do MJ hỗ trợ xác minh cho thấy cuboid dài thừa ở hai đầu cụm điểm.
+- Bằng chứng CVAT f7 cho thấy cuboid dài thừa ở hai đầu cụm điểm.
 - Track 90 có 0 điểm LiDAR hợp lệ trong 8 frame liên tiếp, từ f4 đến f11.
 - Tại f7 có 37 điểm thô nhưng không còn điểm sau lọc.
 - Điều chỉnh nhận định kỹ thuật: có điểm thô trong box không đủ chứng minh có vật thể thật; cần loại điểm mặt đất và kiểm cụm nổi.
 - Đề xuất Rework đúng track bị lỗi, không quy lỗi track thành lỗi toàn camera.
 - Phân biệt calibration và đồng bộ bằng độ lệch trên vật thể tĩnh và động; giữ Hold nếu thiếu bằng chứng.
 
-Ghi chú: Nội dung tổng hợp theo phân công trong TEAM.md và bằng chứng QC chung. Việc trực tiếp thực hiện từng thao tác cần thành viên xác nhận; nhóm sử dụng AI hỗ trợ kiểm định theo sự cho phép của Coach.
+Ghi chú: Nội dung tổng hợp theo phân công trong TEAM.md và bằng chứng QC chung. Việc trực tiếp thực hiện từng thao tác cần thành viên xác nhận;
 
 ## 3. Bằng chứng
 

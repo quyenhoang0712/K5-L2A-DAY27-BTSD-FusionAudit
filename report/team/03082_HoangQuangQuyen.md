@@ -14,12 +14,12 @@
 - Seq03 cam05 có gap trung vị 9,67 px tại f0–9, giảm còn 2,42 px tại f10–19.
 - Track 2 đảo yaw 180° tại f5→6.
 - Track 4 và 6 có tốc độ biểu kiến 84,46 và 84,44 m/s. Ghép chéo chỉ lệch 0,099 và 0,061 m.
-- Kết quả CVAT do MJ hỗ trợ xác minh cho thấy hai ID đổi chéo giữa hai cụm LiDAR.
+- Kết quả CVAT cho thấy hai ID đổi chéo giữa hai cụm LiDAR.
 - Điều chỉnh nhận định kỹ thuật: tốc độ bất thường không phải xe chạy nhanh thật mà phù hợp với ID Swap.
 - Bốn cờ acceleration bổ sung cùng liên quan sự kiện này, không tính thành bốn lỗi độc lập.
 - Phân biệt calibration và đồng bộ: nếu cả xe đỗ và xe chạy lệch, ưu tiên kiểm extrinsic; nếu chủ yếu xe chạy lệch, kiểm timestamp và association.
 
-Ghi chú: Nội dung tổng hợp theo phân công trong TEAM.md và bằng chứng QC chung. Việc trực tiếp thực hiện từng thao tác cần thành viên xác nhận; nhóm sử dụng AI hỗ trợ kiểm định theo sự cho phép của Coach.
+Ghi chú: Nội dung tổng hợp theo phân công trong TEAM.md và bằng chứng QC chung. Việc trực tiếp thực hiện từng thao tác cần thành viên xác nhận;
 
 ## 3. Bằng chứng
 

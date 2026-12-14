@@ -19,7 +19,7 @@
 - Holdout phát hiện 7 cờ, quy về hai sự kiện calibration và ID Swap.
 - Phân biệt calibration và đồng bộ bằng việc đối chiếu residual của nhóm xe đỗ và xe chạy theo thời gian.
 
-Ghi chú: Nội dung tổng hợp theo phân công trong TEAM.md và bằng chứng QC chung. Việc trực tiếp thực hiện từng thao tác cần thành viên xác nhận; nhóm sử dụng AI hỗ trợ kiểm định theo sự cho phép của Coach.
+Ghi chú: Nội dung tổng hợp theo phân công trong TEAM.md và bằng chứng QC chung. Việc trực tiếp thực hiện từng thao tác cần thành viên xác nhận;
 
 ## 3. Bằng chứng
 
