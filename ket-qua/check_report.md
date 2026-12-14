@@ -98,3 +98,20 @@ Khong phat sinh luot mo anh moi.
 khong co Track ID cu the, ghi scene-fXX.
 Giu nguyen lich su de khong sai lech ngan sach.
 Can Coach xac nhan cach ghi ngoai le nay.
+
+## Holdout Seq05: đối chiếu CVAT (không chạy lại engine)
+
+Nguồn: [CVAT Seq05, job 4822314](https://app.cvat.ai/tasks/2834225/jobs/4822314), kết quả có sẵn trong `flags_holdout.csv`, cùng `labels.json`, `calib_log.json`, `detections_2d.json`. Chỉ tính lại các phép đối chiếu cục bộ; không chạy lại pipeline hay sửa nhãn.
+
+| Luật | Đúng / đã kiểm | Cách gom sự kiện |
+|---|---:|---|
+| Calibration step | 1/1 | 1 bước lệch cam01 |
+| Implied speed | 2/2 | 2 cờ cùng 1 lần đổi ID 3↔8 |
+| Acceleration jump | 4/4, xác minh gián tiếp | 4 cửa sổ cùng đi qua f14→15; 0 lỗi độc lập cộng thêm |
+
+- **Calibration cam01:** CVAT f11→f12 thấy viền chiếu lệch trái ở các khối giữa ảnh. Residual tâm trung vị từ 2,82 lên 12,37 px (9 cặp mỗi frame); f12–19 có trung vị các residual theo frame 13,01 px, tương đương **0,75°** theo công thức của cờ. Bước xoay đo trực tiếp từ ma trận extrinsic là **0,70°**, không phải 0,75°. Đoạn f13–19 xác định bằng dữ liệu số, không kết luận đã soi từng frame. Không có kết luận time-sync.
+- **ID Swap 3↔8:** màu hai instance đổi chéo giữa hai cụm có LiDAR qua f14→15. Cùng ID: 9,459 m (Track 3) và 9,089 m (Track 8) trong 0,1 s; nối chéo: 0,038 m (3→8, cụm gần đứng yên) và 0,654 m (8→3, cụm đang di chuyển). Kích thước L/W/H cũng chuyển nguyên bộ giữa hai ID, không phải hai xe tăng tốc và nhảy vị trí. Track 3/8 có yaw nguồn như nhau, không dùng yaw để phân biệt.
+- **Acceleration:** Track 3 ở f13–15 / f14–16: 946,59 / 913,16 m/s². Track 8: 943,35 / 907,54 m/s². Đây là biến thiên vận tốc biểu kiến do nối sai ID, không phải gia tốc thật. F13 và f16 chỉ đối chiếu nhãn nguồn, không mở ảnh.
+- **Precision theo cờ Holdout:** 7/7 (100%) nếu tính cả 4 cờ liên đới; 3/3 cho các cờ trực tiếp; **2 sự kiện xác nhận**, không phải 7 lỗi. **Recall N/A**: không có bộ lỗi độc lập hoặc rà hết mẫu để đếm lỗi bỏ sót. Không suy ra chất lượng toàn sequence từ các cờ được kiểm.
+- **Quỹ:** 4 ảnh cam01 ở f11, f12, f14, f15 dùng làm bằng chứng, cộng 2 panel tự mở ở f11 (cam03/cam05) tính bảo thủ. Seq05 **6/6 lượt**, toàn bài **30/30**, tối đa 2 lượt nhắm vào mỗi Track 3/8 (hai frame dùng chung), dưới 10/sequence. Không dùng thêm ảnh Practice.
+- **Còn thiếu:** cam03/cam05 và kết luận time-sync chưa đủ bằng chứng; chưa xác định điểm kết thúc sai ID trong cả track bằng trực quan. Không sửa box, engine, ngưỡng, tag; không commit hoặc push.

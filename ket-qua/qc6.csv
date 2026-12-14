@@ -1,0 +1,16 @@
+seq,cam,calib_step_frame,sync_signature,flags_confirmed,flags_false,main_root_cause,verdict,condition
+sequence_01,cam01,,chua_kiem,0,0,,Hold,Q02 đã xác nhận drift track 3 bằng LiDAR/chiều dài CVAT; không tính là lỗi camera. Chưa đủ cơ sở Release toàn camera.
+sequence_01,cam03,8,khong,1,0,SNS,Rework,Chỉ cam03 từ f8 đến f19: kiểm/khôi phục extrinsic rồi đối chiếu lại ảnh và LiDAR trên xe đỗ lẫn xe chạy; tại khoảng đã rà không thấy chữ ký chỉ xe chạy lệch.
+sequence_01,cam05,,chua_kiem,0,0,,Hold,Đối chứng hình chiếu cam05; dùng Q02 nếu cần góc thay thế cho track 3.
+sequence_02,cam01,,chua_kiem,0,0,,Hold,Chưa dùng lượt cam01. 0 cờ không đủ Release camera.
+sequence_02,cam03,,chua_kiem,0,0,,Hold,Đã đối chứng f10 qua CVAT API; các khối chồng/che và chỉ một frame nên chưa có đủ bao phủ để Release.
+sequence_02,cam05,,chua_kiem,0,0,,Hold,Đã đối chứng f10 qua CVAT API; các khối rõ bám hình chiếu. Cần thêm bằng chứng theo thời gian trước Release.
+sequence_03,cam01,,chua_kiem,0,0,,Hold,Q05a+b đã xác nhận trong LiDAR; vẫn cần đối chứng riêng chất lượng cam01 trước khi Release camera.
+sequence_03,cam03,,chua_kiem,0,0,,Hold,Q04 đã xác nhận đổi hướng trong LiDAR; vẫn cần đối chứng riêng chất lượng cam03 trước khi Release camera.
+sequence_03,cam05,,co,1,0,SNS,Hold,SNS là giả thuyết tạm (PRC cũng có thể): f5–6 xác nhận dấu hiệu lệch ở xe chạy; cần kiểm timestamp/association để xác định nguồn và độ trễ trước khi Rework camera.
+sequence_04,cam01,,chua_kiem,0,0,,Hold,"Q06 xác nhận Track 5 box dài thừa ở f7; là lỗi track, không tính là lỗi cam01. Chưa đủ bằng chứng Release camera."
+sequence_04,cam03,,chua_kiem,0,0,,Hold,Có hiển thị f7 nhưng không dùng chấm cờ; cần bằng chứng riêng theo camera.
+sequence_04,cam05,,chua_kiem,0,0,,Hold,Q07 xác nhận Track 90 không có cụm LiDAR nổi ở f7; không gán thành lỗi cam05. Chưa đủ bằng chứng Release camera.
+sequence_05,cam01,12,chua_kiem,1,0,SNS,Rework,Chỉ cam01 f12–19: đối chiếu/khôi phục extrinsic rồi rà residual trên xe đỗ và chạy; không suy ra time-sync.
+sequence_05,cam03,,chua_kiem,0,0,,Hold,0 ảnh được dùng làm bằng chứng; panel f11 tự mở rồi đóng. Cần đối chứng calibration/sync trước Release.
+sequence_05,cam05,,chua_kiem,0,0,,Hold,0 ảnh được dùng làm bằng chứng; panel f11 tự mở rồi đóng. Cần đối chứng calibration/sync trước Release.
