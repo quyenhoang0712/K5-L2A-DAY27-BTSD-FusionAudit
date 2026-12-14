@@ -9,7 +9,7 @@ python -m unittest discover -s ket-qua/tinh-nang/fusion_audit -v
 python ket-qua/tinh-nang/fusion_audit/pipeline.py analyze --data day27_fake_data --synthetic-expected SYNTHETIC_EXPECTED.json
 ```
 
-Real practice, only if coach authorizes AI-assisted code:
+Real practice, subject to coach approval:
 
 ```bash
 python ket-qua/tinh-nang/fusion_audit/pipeline.py validate --data data
