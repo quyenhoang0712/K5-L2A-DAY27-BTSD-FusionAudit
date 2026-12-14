@@ -1,39 +1,28 @@
 # Team · Day 27
 
-## Thông tin nhóm
-
-- Tên nhóm (mã nhóm):
-- Lớp / Level:
-- Nhánh thực hiện: A / B / C
-- Repo nhóm: `K5-<Level>-DAY27-<TenNhom>-FusionAudit`
+- Tên nhóm: BTSD
+- Lớp / Level: L2A
+- Nhánh thực hiện: C (dự kiến; nhóm xác nhận trước lock)
+- Repo nhóm: `K5-L2A-DAY27-BTSD-FusionAudit`
 
 ## Thành viên
 
-Điền đầy đủ thành viên (4–5 người). Dùng cột `Bí danh` (`P1` … `P5`) khi ghi cột `reviewer` trong `ket-qua/audit_log.csv`.
-
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
-| --: | ------ | ---- | ----- | ------- | ------- |
-|   1 | ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
-|   2 | ...    | ...  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
-|   3 | ...    | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt; kiêm Điều phối nếu nhóm 4) |
-|   4 | ...    | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Hoàng Quang Quyền | 03082 | Chưa xác nhận | P1 | Trưởng guideline / thuật toán; sequence_03 |
+| 2 | Phạm Gia Bách | 03085 | Chưa xác nhận | P2 | Người chạy lệnh / kiểm thử; sequence_02 |
+| 3 | Hoàng Kim Chi | 03172 | Chưa xác nhận | P3 | Trưởng nhật ký / điều phối; sequence_01 |
+| 4 | Hồ Đăng Mạnh | 03092 | Chưa xác nhận | P4 | Trưởng QC; sequence_04 |
 
-*(Nếu nhóm 5 người, thêm dòng `5` với bí danh `P5`, vai trò `Điều phối (giữ giờ, 5 slide)`.)*
-
-Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence nào thì sang máy đó. Trưởng nhật ký là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
+Mỗi sequence chỉ trên một máy CVAT; P3 giữ nhật ký duy nhất. Quỹ đề xuất: P1 8, P2 3, P3 6, P4 7, dự phòng 6.
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+- Xe đỗ: Track 4, tốc độ trung vị 0,36 m/s, 372 điểm LiDAR hỗ trợ.
+- Xe chạy: Track 7, tốc độ trung vị 13,05 m/s, 380 điểm LiDAR hỗ trợ.
+- Camera: residual trên cả ba camera của hai track đều dưới 3 px.
+- Nhân chứng bất đồng: chưa phát hiện bất đồng qua số liệu.
+- Kết luận: ba nguồn phù hợp về mặt định lượng; chưa xác nhận trực quan riêng cho hai track tại T1.
 
 ## Cá nhân
-
-Mỗi thành viên tạo một báo cáo riêng trong `report/team/` theo dạng:
-
-```text
-report/team/MSSV_HoTen.md
-```
-
-Ví dụ: `report/team/2A20260001_NguyenVanAn.md`.
+Mỗi người hoàn thành báo cáo và Exit ticket trong `report/team/`.

@@ -204,6 +204,43 @@ def no_support(ctx):
     return out
 
 
+
+@rule("acceleration_jump")
+def acceleration_jump(ctx):
+    out = []
+    threshold = float(ctx["th"].get("acceleration_ms2", 30.0))
+    for tid, rows in ctx["tracks"].items():
+        for a, b, c in zip(rows, rows[1:], rows[2:]):
+            if b["frame"] != a["frame"] + 1 or c["frame"] != b["frame"] + 1: continue
+            dt1, dt2 = b["t"]-a["t"], c["t"]-b["t"]
+            if min(dt1, dt2) <= 0: continue
+            p = lambda r: np.array([r["x"], r["y"]], float)
+            acc = float(np.linalg.norm((p(c)-p(b))/dt2 - (p(b)-p(a))/dt1)/((dt1+dt2)/2))
+            if acc > threshold:
+                out.append(flag(ctx,"label","acceleration_jump",f"{acc:.2f} m/s^2", "",tid,a["frame"],c["frame"]))
+    return out
+
+@rule("ground_clearance")
+def ground_clearance(ctx):
+    out, cache = [], {}
+    threshold = float(ctx["th"].get("ground_clearance_m", 0.3))
+    for tid, rows in ctx["tracks"].items():
+        for r in rows:
+            f = r["frame"]
+            if f not in cache: cache[f] = read_pcd_xyz(ctx["dir"] / f"lidar/{f:06d}.pcd")
+            cloud = cache[f]
+            dist = np.linalg.norm(cloud[:,:2]-[r["x"],r["y"]],axis=1)
+            rad = math.hypot(r["l"],r["w"])/2
+            z = cloud[(dist > rad+0.2) & (dist < rad+1.8),2]
+            if len(z) < 20: continue
+            q10, q30 = np.quantile(z,[0.1,0.3])
+            if q30-q10 > 0.25: continue
+            gap = r["z"]-r["h"]/2-q10
+            if gap > threshold:
+                out.append(flag(ctx,"label","ground_clearance",f"{gap:.2f} m above local ground proxy (n={len(z)})","",tid,f,f))
+    return out
+
+
 def rule_template(ctx):
     """Copy me (branch B). Rename, add @rule("your_name") above, add the name to rules_on.
 

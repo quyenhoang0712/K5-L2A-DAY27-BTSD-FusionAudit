@@ -1,0 +1,17 @@
+# Day 27 - BTSD - Practice thresholds
+calib_deg: 0.5 # Tieu chi lo, khong doi
+
+calib_min_frames: 3 # lý do: Giu mac dinh de giam nhieu tuc thoi; calib Seq01 ton tai 12 frame lien tiep.
+moving_px: 6.0 # lý do: Seq03 cam05 co gap 7.51 px, cao hon ro ret so voi cac camera con lai.
+moving_speed_ms: 1.0 # lý do: Nhom xe do tu 0 den 0.75 m/s, nhom xe chay tu 6.77 den 13.36 m/s.
+size_cv: 0.05 # lý do: 40/41 track co CV duoi 5%; Seq01 track 3 co CV 11.11%.
+yaw_jump_deg: 120 # lý do: 40/41 track khong nhay yaw; Seq03 track 2 nhay 180 do.
+v_max_car_ms: 50 # lý do: Giu mac dinh; Seq03 track 4 va 6 nhay 84 m/s.
+no_support_frames: 3 # lý do: Giu mac dinh de loai mat diem tuc thoi; Seq04 track 90 co 8 frame lien tiep bang 0 diem.
+
+min_points: 10
+match_gate_px: 120
+car_size_range: {l: [3.0, 6.0], w: [1.4, 2.3], h: [1.2, 2.2]}
+rules_on: [calib_step, moving_only, size_plausible, size_drift, implied_speed, no_support, acceleration_jump, ground_clearance]
+acceleration_ms2: 30.0 # lý do: Practice 280 windows >10; 4 windows >30, chưa xác minh cờ bị bỏ.
+ground_clearance_m: 0.3 # lý do: Ngưỡng thử nghiệm; cần đối chứng và kiểm coverage ground proxy.
