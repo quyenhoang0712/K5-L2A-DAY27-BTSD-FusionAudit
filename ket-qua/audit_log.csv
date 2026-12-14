@@ -1,31 +1,31 @@
 seq,frame,track_id,cam,reviewer,reason,finding
-sequence_01,0,scene-f00,cam01,"MJ (AI, Coach cho phép)",Hiển thị mặc định khi mở job Seq01; tính bảo thủ trong quỹ,Không dùng để chấm cờ. Đây không phải lượt hướng dẫn T1; scene không phải Track ID.
-sequence_01,0,scene-f00,cam03,"MJ (AI, Coach cho phép)",Hiển thị mặc định khi mở job Seq01; tính bảo thủ trong quỹ,Không dùng để chấm cờ. Đây không phải lượt hướng dẫn T1; scene không phải Track ID.
-sequence_01,0,scene-f00,cam05,"MJ (AI, Coach cho phép)",Hiển thị mặc định khi mở job Seq01; tính bảo thủ trong quỹ,Không dùng để chấm cờ. Đây không phải lượt hướng dẫn T1; scene không phải Track ID.
-sequence_01,7,3,cam01,"MJ (AI, Coach cho phép)",Q02: baseline cùng ID,"Trong CVAT track_id=3, L/W/H 4,35/1,92/1,54 m; khối sát hai đầu cụm LiDAR hơn f19."
-sequence_01,7,4,cam03,"MJ (AI, Coach cho phép)",Q01: trước bước lệch,"Ảnh cam03 phóng lớn: biên chiếu bám các khối ảnh mô phỏng tốt hơn f8, dù có vài hình chồng."
-sequence_01,8,scene-f08,cam01,"MJ (AI, Coach cho phép)",Panel cam01 vẫn mở; tính bảo thủ,Không dùng để kết luận; cam03 đang được phóng lớn.
-sequence_01,8,4,cam03,"MJ (AI, Coach cho phép)",Q01: sau bước lệch,"Nhiều đường chiếu lệch trái so với khối màu gốc, thấy ở khối cam phía trái và khối tím bên phải; không chỉ một vật thể. Khớp bước đổi extrinsic và residual."
-sequence_01,19,3,cam01,"MJ (AI, Coach cho phép)",Q02: so kích thước và LiDAR trong đoạn cờ,"Track_id=3, L/W/H 5,44/1,92/1,54 m; hình Top/Side có phần box kéo ra ngoài hai mép cụm LiDAR."
-sequence_01,19,4,cam03,"MJ (AI, Coach cho phép)",Q01: quan sát cuối đoạn,"Vẫn có sai khớp hình chiếu trên cam03; nhiều khối chồng/cắt mép, không dùng để nhận dạng từng xe. Mã xác nhận residual kéo dài đến f19."
-sequence_03,0,scene-f00,cam01,"MJ (AI, Coach cho phép)",Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
-sequence_03,0,scene-f00,cam03,"MJ (AI, Coach cho phép)",Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
-sequence_03,0,scene-f00,cam05,"MJ (AI, Coach cho phép)",Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
-sequence_03,5,2,cam05,"MJ (AI, Coach cho phép)",Q04 baseline LiDAR; Q03 đối chiếu camera,"Mũi đỏ track 2 ở đầu dưới-trái trong phối cảnh cố định. Cam05 thấy khối màu mô phỏng nhưng chưa ghép chắc từng xe với hình chiếu. Tái xem đúng ảnh cũ với đường chiếu riêng: ID 3 ôm khối vàng-lục tương đối sát, ID 7 lệch sang phải so với khối xanh lam; xác nhận dấu hiệu moving_only, không xác định độ trễ hay nguyên nhân vật lý."
-sequence_03,6,2,cam05,"MJ (AI, Coach cho phép)",Q04 sau bước nhảy; Q03 đối chiếu camera,"Mũi đỏ chuyển sang đầu trên-phải, vẫn ôm cùng cụm LiDAR. Q03 chưa đủ bằng chứng để chốt lệch chủ yếu ở xe chạy. Tái xem đúng ảnh cũ với đường chiếu riêng: ID 3 ôm khối vàng-lục tương đối sát, ID 7 lệch sang phải so với khối xanh lam; xác nhận dấu hiệu moving_only, không xác định độ trễ hay nguyên nhân vật lý."
-sequence_03,11,4,cam05,"MJ (AI, Coach cho phép)",Q05a+b: hai ID trước ranh 11→12,"Trong LiDAR Color by Instance, ID 4 cam/hồng ở cụm dưới-trái; ID 6 xanh lục ở cụm trên-phải. Hình camera không đủ phân biệt hai xe."
-sequence_03,12,6,cam05,"MJ (AI, Coach cho phép)",Q05a+b: hai ID sau ranh 11→12,"Cùng hai cụm LiDAR gần như giữ vị trí nhưng màu hai ID hoán đổi. Số liệu ghép chéo dịch 0,061–0,099 m; ghép cùng ID dịch 8,44 m."
-sequence_03,13,scene-f13,cam01,"MJ (AI, Coach cho phép)",Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
-sequence_03,13,scene-f13,cam03,"MJ (AI, Coach cho phép)",Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
-sequence_03,13,scene-f13,cam05,"MJ (AI, Coach cho phép)",Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
-sequence_04,7,5,cam01,"MJ (AI, Coach cho phép)",Q06: Car quá dài; CVAT job 4822238,"ID 5 L/W/H 9,50/1,77/1,50 m; Top và Side cho thấy cụm điểm nổi chỉ chiếm vùng giữa, hai đầu box thừa rõ."
-sequence_04,7,scene-f07,cam03,"MJ (AI, Coach cho phép)",Panel hiển thị mặc định; tính vào quỹ,Không dùng panel này để chốt cờ; không quy lỗi camera.
-sequence_04,7,90,cam05,"MJ (AI, Coach cho phép)","Q07: đối chiếu cuboid, LiDAR và ảnh","CVAT object 11 có track_id=90. Top có lưới điểm đáy đều, Side/Front không có cụm nổi; không xác định được xe tương ứng từ ảnh mô phỏng. Checker cho 0 điểm nổi sau lọc cả f4–11 (37 điểm thô ở f7)."
-sequence_02,10,scene-f10,cam03,"MJ (AI, Coach cho phép)",Đối chứng ảnh nguồn lấy từ CVAT API; không mở toàn job,"Chiếu box gốc lên ảnh. Khối lớn và các khối nhìn rõ khá khớp, vài vật thể che/chồng nên không kết luận sạch toàn camera."
-sequence_02,10,1,cam05,"MJ (AI, Coach cho phép)",Đối chứng ảnh nguồn lấy từ CVAT API; không mở toàn job,Khối đỏ của track 1 và các cụm rõ có hình chiếu sát biên ảnh; mẫu đơn không đủ kiểm cả khoảng thời gian.
-sequence_05,11,scene-f11,cam01,"MJ (AI, Coach cho phép)",Calibration: mốc trước bước; CVAT job 4822314,"Hình chiếu sát hơn các khối ở giữa; residual tâm trung vị 2,82 px (9 cặp) từ dữ liệu nguồn."
-sequence_05,11,scene-f11,cam03,"MJ (AI, Coach cho phép)","Panel mặc định khi vào job, tính bảo thủ",Đóng sau khi panel có tên; không dùng để chấm hoặc kết luận chất lượng cam03.
-sequence_05,11,scene-f11,cam05,"MJ (AI, Coach cho phép)","Panel mặc định khi vào job, tính bảo thủ",Đóng sau khi panel có tên; không dùng để chấm hoặc kết luận chất lượng cam05.
-sequence_05,12,scene-f12,cam01,"MJ (AI, Coach cho phép)",Calibration: mốc sau bước,"Viền chiếu lệch trái thấy ở các khối trung tâm; các khối LiDAR vẫn có cuboid. Residual trung vị 12,37 px (9 cặp)."
-sequence_05,14,3,cam01,"MJ (AI, Coach cho phép)",ID Swap 3 và 8: ảnh + LiDAR trước ranh 14→15,"Theo màu instance, cuboid hồng ở cụm phía dưới/phải của cặp, xanh lục ở cụm phía trên/trái. Ảnh cam01 không dùng để gán danh tính."
-sequence_05,15,8,cam01,"MJ (AI, Coach cho phép)",ID Swap 3 và 8: ảnh + LiDAR sau ranh 14→15,"Hai màu đổi chéo giữa hai cụm vẫn bám LiDAR. Nối cùng ID: 9,46 và 9,09 m/0,1 s; nối chéo: 0,038 và 0,654 m. Hai frame được dùng chung cho cả hai track."
+sequence_01,0,scene-f00,cam01,P3,Hiển thị mặc định khi mở job Seq01; tính bảo thủ trong quỹ,Không dùng để chấm cờ. Đây không phải lượt hướng dẫn T1; scene không phải Track ID.
+sequence_01,0,scene-f00,cam03,P3,Hiển thị mặc định khi mở job Seq01; tính bảo thủ trong quỹ,Không dùng để chấm cờ. Đây không phải lượt hướng dẫn T1; scene không phải Track ID.
+sequence_01,0,scene-f00,cam05,P3,Hiển thị mặc định khi mở job Seq01; tính bảo thủ trong quỹ,Không dùng để chấm cờ. Đây không phải lượt hướng dẫn T1; scene không phải Track ID.
+sequence_01,7,3,cam01,P3,Q02: baseline cùng ID,"Trong CVAT track_id=3, L/W/H 4,35/1,92/1,54 m; khối sát hai đầu cụm LiDAR hơn f19."
+sequence_01,7,4,cam03,P3,Q01: trước bước lệch,"Ảnh cam03 phóng lớn: biên chiếu bám các khối ảnh mô phỏng tốt hơn f8, dù có vài hình chồng."
+sequence_01,8,scene-f08,cam01,P3,Panel cam01 vẫn mở; tính bảo thủ,Không dùng để kết luận; cam03 đang được phóng lớn.
+sequence_01,8,4,cam03,P3,Q01: sau bước lệch,"Nhiều đường chiếu lệch trái so với khối màu gốc, thấy ở khối cam phía trái và khối tím bên phải; không chỉ một vật thể. Khớp bước đổi extrinsic và residual."
+sequence_01,19,3,cam01,P3,Q02: so kích thước và LiDAR trong đoạn cờ,"Track_id=3, L/W/H 5,44/1,92/1,54 m; hình Top/Side có phần box kéo ra ngoài hai mép cụm LiDAR."
+sequence_01,19,4,cam03,P3,Q01: quan sát cuối đoạn,"Vẫn có sai khớp hình chiếu trên cam03; nhiều khối chồng/cắt mép, không dùng để nhận dạng từng xe. Mã xác nhận residual kéo dài đến f19."
+sequence_03,0,scene-f00,cam01,P1,Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
+sequence_03,0,scene-f00,cam03,P1,Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
+sequence_03,0,scene-f00,cam05,P1,Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
+sequence_03,5,2,cam05,P1,Q04 baseline LiDAR; Q03 đối chiếu camera,"Mũi đỏ track 2 ở đầu dưới-trái trong phối cảnh cố định. Cam05 thấy khối màu mô phỏng nhưng chưa ghép chắc từng xe với hình chiếu. Tái xem đúng ảnh cũ với đường chiếu riêng: ID 3 ôm khối vàng-lục tương đối sát, ID 7 lệch sang phải so với khối xanh lam; xác nhận dấu hiệu moving_only, không xác định độ trễ hay nguyên nhân vật lý."
+sequence_03,6,2,cam05,P1,Q04 sau bước nhảy; Q03 đối chiếu camera,"Mũi đỏ chuyển sang đầu trên-phải, vẫn ôm cùng cụm LiDAR. Q03 chưa đủ bằng chứng để chốt lệch chủ yếu ở xe chạy. Tái xem đúng ảnh cũ với đường chiếu riêng: ID 3 ôm khối vàng-lục tương đối sát, ID 7 lệch sang phải so với khối xanh lam; xác nhận dấu hiệu moving_only, không xác định độ trễ hay nguyên nhân vật lý."
+sequence_03,11,4,cam05,P1,Q05a+b: hai ID trước ranh 11→12,"Trong LiDAR Color by Instance, ID 4 cam/hồng ở cụm dưới-trái; ID 6 xanh lục ở cụm trên-phải. Hình camera không đủ phân biệt hai xe."
+sequence_03,12,6,cam05,P1,Q05a+b: hai ID sau ranh 11→12,"Cùng hai cụm LiDAR gần như giữ vị trí nhưng màu hai ID hoán đổi. Số liệu ghép chéo dịch 0,061–0,099 m; ghép cùng ID dịch 8,44 m."
+sequence_03,13,scene-f13,cam01,P1,Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
+sequence_03,13,scene-f13,cam03,P1,Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
+sequence_03,13,scene-f13,cam05,P1,Lượt hiển thị tự động lúc vào/mở lại job; tính quỹ dự phòng,"Không dùng lượt này để chấm cờ; scene là lượt toàn cảnh, không phải Track ID."
+sequence_04,7,5,cam01,P4,Q06: Car quá dài; CVAT job 4822238,"ID 5 L/W/H 9,50/1,77/1,50 m; Top và Side cho thấy cụm điểm nổi chỉ chiếm vùng giữa, hai đầu box thừa rõ."
+sequence_04,7,scene-f07,cam03,P4,Panel hiển thị mặc định; tính vào quỹ,Không dùng panel này để chốt cờ; không quy lỗi camera.
+sequence_04,7,90,cam05,P4,"Q07: đối chiếu cuboid, LiDAR và ảnh","CVAT object 11 có track_id=90. Top có lưới điểm đáy đều, Side/Front không có cụm nổi; không xác định được xe tương ứng từ ảnh mô phỏng. Checker cho 0 điểm nổi sau lọc cả f4–11 (37 điểm thô ở f7)."
+sequence_02,10,scene-f10,cam03,P2,Đối chứng ảnh nguồn lấy từ CVAT API; không mở toàn job,"Chiếu box gốc lên ảnh. Khối lớn và các khối nhìn rõ khá khớp, vài vật thể che/chồng nên không kết luận sạch toàn camera."
+sequence_02,10,1,cam05,P2,Đối chứng ảnh nguồn lấy từ CVAT API; không mở toàn job,Khối đỏ của track 1 và các cụm rõ có hình chiếu sát biên ảnh; mẫu đơn không đủ kiểm cả khoảng thời gian.
+sequence_05,11,scene-f11,cam01,P1,Calibration: mốc trước bước; CVAT job 4822314,"Hình chiếu sát hơn các khối ở giữa; residual tâm trung vị 2,82 px (9 cặp) từ dữ liệu nguồn."
+sequence_05,11,scene-f11,cam03,P1,"Panel mặc định khi vào job, tính bảo thủ",Đóng sau khi panel có tên; không dùng để chấm hoặc kết luận chất lượng cam03.
+sequence_05,11,scene-f11,cam05,P1,"Panel mặc định khi vào job, tính bảo thủ",Đóng sau khi panel có tên; không dùng để chấm hoặc kết luận chất lượng cam05.
+sequence_05,12,scene-f12,cam01,P1,Calibration: mốc sau bước,"Viền chiếu lệch trái thấy ở các khối trung tâm; các khối LiDAR vẫn có cuboid. Residual trung vị 12,37 px (9 cặp)."
+sequence_05,14,3,cam01,P1,ID Swap 3 và 8: ảnh + LiDAR trước ranh 14→15,"Theo màu instance, cuboid hồng ở cụm phía dưới/phải của cặp, xanh lục ở cụm phía trên/trái. Ảnh cam01 không dùng để gán danh tính."
+sequence_05,15,8,cam01,P1,ID Swap 3 và 8: ảnh + LiDAR sau ranh 14→15,"Hai màu đổi chéo giữa hai cụm vẫn bám LiDAR. Nối cùng ID: 9,46 và 9,09 m/0,1 s; nối chéo: 0,038 và 0,654 m. Hai frame được dùng chung cho cả hai track."

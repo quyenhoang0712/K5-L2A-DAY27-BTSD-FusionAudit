@@ -115,3 +115,13 @@ Nguồn: [CVAT Seq05, job 4822314](https://app.cvat.ai/tasks/2834225/jobs/482231
 - **Precision theo cờ Holdout:** 7/7 (100%) nếu tính cả 4 cờ liên đới; 3/3 cho các cờ trực tiếp; **2 sự kiện xác nhận**, không phải 7 lỗi. **Recall N/A**: không có bộ lỗi độc lập hoặc rà hết mẫu để đếm lỗi bỏ sót. Không suy ra chất lượng toàn sequence từ các cờ được kiểm.
 - **Quỹ:** 4 ảnh cam01 ở f11, f12, f14, f15 dùng làm bằng chứng, cộng 2 panel tự mở ở f11 (cam03/cam05) tính bảo thủ. Seq05 **6/6 lượt**, toàn bài **30/30**, tối đa 2 lượt nhắm vào mỗi Track 3/8 (hai frame dùng chung), dưới 10/sequence. Không dùng thêm ảnh Practice.
 - **Còn thiếu:** cam03/cam05 và kết luận time-sync chưa đủ bằng chứng; chưa xác định điểm kết thúc sai ID trong cả track bằng trực quan. Không sửa box, engine, ngưỡng, tag; không commit hoặc push.
+
+## Xác nhận reviewer
+
+Cột reviewer ghi thành viên xác minh kết quả cuối cùng:
+- P1: Sequence 03 và 05.
+- P2: Sequence 02.
+- P3: Sequence 01.
+- P4: Sequence 04.
+
+Giữ nguyên 30 lượt mở ảnh, bằng chứng và kết quả kiểm định ban đầu.
